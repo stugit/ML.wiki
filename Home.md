@@ -91,7 +91,8 @@ A **classification** model predicts discrete values. For example, classification
 
 
 ## Descending into ML
-
+ * [Video Lecture](https://developers.google.com/machine-learning/crash-course/descending-into-ml/video-lecture)
+ * [Linear Regression](https://developers.google.com/machine-learning/crash-course/descending-into-ml/linear-regression)
 ## Reducing Loss
 
 ## First Steps with TF
