@@ -99,7 +99,7 @@ A **classification** model predicts discrete values. For example, classification
  * [Video Lecture](https://developers.google.com/machine-learning/crash-course/reducing-loss/video-lecture)
  * [An Iterative Approach](https://developers.google.com/machine-learning/crash-course/reducing-loss/an-iterative-approach)
  * [Gradient Descent](https://developers.google.com/machine-learning/crash-course/reducing-loss/gradient-descent)
- * [Learning Rate]
+ * [Learning Rate](https://developers.google.com/machine-learning/crash-course/reducing-loss/learning-rate)
  * [Optimizing Learning Rate]
  * [Stochastic Gradient Descent]
  * [Playground Exercise]
