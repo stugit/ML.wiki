@@ -106,6 +106,15 @@ A **classification** model predicts discrete values. For example, classification
  * [Check Your Understanding](https://developers.google.com/machine-learning/crash-course/reducing-loss/check-your-understanding)
 
 ## First Steps with TF
+ * Video Lecture
+ * Toolkit
+ * Programming Exercises
 
 ## Generalization
+ * Video Lecture
+ * Peril of Overfitting
 
+## Training and Test Sets
+ * Video Lecture
+ * Splitting Data
+ * Papp
