@@ -103,7 +103,7 @@ A **classification** model predicts discrete values. For example, classification
  * [Optimizing Learning Rate](https://developers.google.com/machine-learning/crash-course/fitter/graph)
  * [Stochastic Gradient Descent](https://developers.google.com/machine-learning/crash-course/reducing-loss/stochastic-gradient-descent)
  * [Playground Exercise](https://developers.google.com/machine-learning/crash-course/reducing-loss/playground-exercise)
- * [Check Your Understanding]
+ * [Check Your Understanding](https://developers.google.com/machine-learning/crash-course/reducing-loss/check-your-understanding)
 
 ## First Steps with TF
 
