@@ -25,6 +25,7 @@ In the spam detector example, the features could include the following:
 * sender's address
 * time of day the email was sent
 * email contains the phrase "one weird trick."
+
 ### Examples
 An example is a particular instance of data, x. (We put x in boldface to indicate that it is a vector.) We break examples into two categories:
 
@@ -37,8 +38,9 @@ Use labeled examples to train the model. In our spam detector example, the label
 
 For example, the following table shows 5 labeled examples from a data set containing information about housing prices in California:
 
-| housingMedianAge | totalRooms | totalBedrooms | medianHouseValue |
-| (feature) | (feature) | (feature) | (label) |
+housingMedianAge | totalRooms | totalBedrooms | medianHouseValue
+(feature) | (feature) | (feature) | (label)
+--------- | --------- | --------- | -------
 15	5612	1283	66900
 19	7650	1901	80100
 17	720	174	85700
