@@ -39,7 +39,6 @@ Use labeled examples to train the model. In our spam detector example, the label
 For example, the following table shows 5 labeled examples from a data set containing information about housing prices in California:
 
 housingMedianAge | totalRooms | totalBedrooms | medianHouseValue
-(feature) | (feature) | (feature) | (label)
 --------- | --------- | --------- | -------
 15	5612	1283	66900
 19	7650	1901	80100
