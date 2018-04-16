@@ -27,14 +27,15 @@ In the spam detector example, the features could include the following:
 * email contains the phrase "one weird trick."
 
 ### Examples
-An example is a particular instance of data, x. (We put x in boldface to indicate that it is a vector.) We break examples into two categories:
+An **example** is a particular instance of data, x. (We put x in boldface to indicate that it is a vector.) We break examples into two categories:
 
 labeled examples
 unlabeled examples
+
 A **labeled example** includes both feature(s) and the label. That is:
 
   labeled examples: {features, label}: (x, y)
-Use labeled examples to train the model. In our spam detector example, the labeled examples would be individual emails that users have explicitly marked as "spam" or "not spam."
+Use labeled examples to **train** the model. In our spam detector example, the labeled examples would be individual emails that users have explicitly marked as "spam" or "not spam."
 
 For example, the following table shows 5 labeled examples from a data set containing information about housing prices in California:
 
@@ -46,49 +47,47 @@ housingMedianAge (feature)  | totalRooms (feature) | totalBedrooms (feature) | m
 14 | 1501 | 337 | 73400
 20 | 1454 | 326 | 65500
 
-An unlabeled example contains features but not the label. That is:
+An **unlabeled example** contains features but not the label. That is:
 
   unlabeled examples: {features, ?}: (x, ?)
-Here are 3 unlabeled examples from the same housing dataset, which exclude medianHouseValue:
+Here are 3 unlabeled examples from the same housing dataset, which exclude **medianHouseValue**:
 
-housingMedianAge
-(feature)	totalRooms
-(feature)	totalBedrooms
-(feature)
-42	1686	361
-34	1226	180
-33	1077	271
+housingMedianAge (feature) | totalRooms (feature) | totalBedrooms (feature)
+42 | 1686 | 361
+34 | 1226 | 180
+33 | 1077 | 271
+
 Once we've trained our model with labeled examples, we use that model to predict the label on unlabeled examples. In the spam detector, unlabeled examples are new emails that humans haven't yet labeled.
 
-Models
+### Models
 A model defines the relationship between features and label. For example, a spam detection model might associate certain features strongly with "spam". Let's highlight two phases of a model's life:
 
-Training means creating or learning the model. That is, you show the model labeled examples and enable the model to gradually learn the relationships between features and label.
+* **Training** means creating or l**earning** the model. That is, you show the model labeled examples and enable the model to gradually learn the relationships between features and label.
 
-Inference means applying the trained model to unlabeled examples. That is, you use the trained model to make useful predictions (y'). For example, during inference, you can predict medianHouseValue for new unlabeled examples.
+* **Inference** means applying the trained model to unlabeled examples. That is, you use the trained model to make useful predictions (y'). For example, during inference, you can predict **medianHouseValue** for new unlabeled examples.
 
-Regression vs. classification
-A regression model predicts continuous values. For example, regression models make predictions that answer questions like the following:
+### Regression vs. classification
+A **regression** model predicts continuous values. For example, regression models make predictions that answer questions like the following:
 
-What is the value of a house in California?
+### What is the value of a house in California?
 
-What is the probability that a user will click on this ad?
+### What is the probability that a user will click on this ad?
 
-A classification model predicts discrete values. For example, classification models make predictions that answer questions like the following:
+A **classification** model predicts discrete values. For example, classification models make predictions that answer questions like the following:
 
-Is a given email message spam or not spam?
+* Is a given email message spam or not spam?
 
-Is this an image of a dog, a cat, or a hamster?
+* Is this an image of a dog, a cat, or a hamster?
 
-Key Terms
-classification model
-example
-feature
-inference
-label
-model
-regression
-training
+### Key Terms
+* [classification model](https://developers.google.com/machine-learning/crash-course/glossary#classification_model)
+* [example](https://developers.google.com/machine-learning/crash-course/glossary#example)
+* [feature](https://developers.google.com/machine-learning/crash-course/glossary#feature)
+* [inference](https://developers.google.com/machine-learning/crash-course/glossary#inference)
+* [label](https://developers.google.com/machine-learning/crash-course/glossary#label)
+* [model](https://developers.google.com/machine-learning/crash-course/glossary#model)
+* [regression](https://developers.google.com/machine-learning/crash-course/glossary#regression)
+* [training](https://developers.google.com/machine-learning/crash-course/glossary#training)
 
 
 ## Descending into ML
