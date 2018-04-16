@@ -38,13 +38,14 @@ Use labeled examples to train the model. In our spam detector example, the label
 
 For example, the following table shows 5 labeled examples from a data set containing information about housing prices in California:
 
-housingMedianAge | totalRooms | totalBedrooms | medianHouseValue
+housingMedianAge \(feature)  | totalRooms (feature) | totalBedrooms (feature) | medianHouseValue (label)
 --------- | --------- | --------- | -------
-15	5612	1283	66900
-19	7650	1901	80100
-17	720	174	85700
-14	1501	337	73400
-20	1454	326	65500
+15 | 5612 | 1283 | 66900
+19 | 7650 | 1901 | 80100
+17 | 720 | 174 | 85700
+14 | 1501 | 337 | 73400
+20 | 1454 | 326 | 65500
+
 An unlabeled example contains features but not the label. That is:
 
   unlabeled examples: {features, ?}: (x, ?)
