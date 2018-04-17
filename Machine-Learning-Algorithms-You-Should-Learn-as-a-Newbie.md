@@ -22,6 +22,8 @@ For example, consider a population of people that use the decision tree algorith
 
 ## Logistic Regression
 
+[[https://github.com/stugit/ML/blob/master/img/Random-Forest.jpg]]
+
 Logistic Regression has a proper use case where a set of independent variables are available and the algorithm is used to estimate discrete values out of them. It helps in predicting the probability of an event by using a logistics function.
 
 Some of the real world examples are predicting the revenues of a specific product in a category of its own and estimating the chances of an earthquake happening in a prone area on a particular day.
