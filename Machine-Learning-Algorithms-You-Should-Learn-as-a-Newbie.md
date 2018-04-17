@@ -3,7 +3,7 @@ In our present world, the definition of manual is changing since a lot of tasks 
 There is no doubt that machine learning along with artificial intelligence is gaining more popularity and becoming more accessible in past couple of years. These machine learning algorithms are mainly categorized into three different broad categories: Supervised, Unsupervised, and Reinforcement. Let us take a look at what they exactly mean.
 
 # 3 Main Categories of Machine Learning Algorithms
-##Supervised Algorithms
+## Supervised Algorithms
 In this category, a certain data set is available as an input, commonly known as training data set. During this session, the model will adjust variables provided as input to map to the corresponding output.
 
 ## Unsupervised Algorithms
