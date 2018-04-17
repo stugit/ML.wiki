@@ -18,15 +18,15 @@ We will be covering following algorithms in this article to suit your needs.
 
 It uses a tree-like graph or model of decisions and their possible outcomes. To make a correct decision, the model describes a minimum number of questions to ask. It approaches a problem in a structured and a systematic way to find a solution that is logical. Mainly, the algorithm is used to solve classification problems.
 
-[[https://github.com/stugit/ML/blob/master/img/Random-Forest.jpg|random-forest]]
+[[https://github.com/stugit/ML/blob/master/img/Decision-Trees.jpg|alt=decision-trees]]
 
 For example, consider a population of people that use the decision tree algorithm to identify who will like to have a credit card. The age and employment status are the properties used. If a person’s age is over 25 and the person is employed, they will tend to have a credit card.
 
-[[https://github.com/stugit/ML/blob/master/img/Random-Forest.jpg|random-forest]]
+[[https://github.com/stugit/ML/blob/master/img/Random-Forest.jpg|alt=random-forest]]
 
 ## Logistic Regression
 
-[[https://github.com/stugit/ML/blob/master/img/Decision-Trees.jpg|decisors-tree]]
+[[https://github.com/stugit/ML/blob/master/img/logistic-regression.png|alt=logistic-regression]]
 
 Logistic Regression has a proper use case where a set of independent variables are available and the algorithm is used to estimate discrete values out of them. It helps in predicting the probability of an event by using a logistics function.
 
@@ -38,7 +38,7 @@ This algorithm uses data points to find the best model for the available data se
 
 The relationship established between the dependent and the independent variable is the outcome in form of a line. A real world example of this algorithm will be the amount of crop yielding to rainfall where yield is the dependent variable and rainfall is the independent variable.
 
-[[https://github.com/stugit/ML/blob/master/img/linear-regression.png|alt=linear-regression.png]]
+[[https://github.com/stugit/ML/blob/master/img/linear-regression.png|alt=linear-regression]]
 
 ## Naive Bayes Algorithm
 [[https://github.com/stugit/ML/blob/master/img/Naive-Bayes-Algorithm.jpg|alt=naive-bayes-algorithm]]
