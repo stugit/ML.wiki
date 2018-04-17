@@ -32,6 +32,8 @@ This algorithm uses data points to find the best model for the available data se
 
 The relationship established between the dependent and the independent variable is the outcome in form of a line. A real world example of this algorithm will be the amount of crop yielding to rainfall where yield is the dependent variable and rainfall is the independent variable.
 
+[[https://github.com/stugit/ML/blob/master/img/linear-regression.png|alt=linear-regression.png]]
+
 ## Naive Bayes Algorithm
 [[https://github.com/stugit/ML/blob/master/img/Naive-Bayes-Algorithm.jpg|alt=naive-bayes-algorithm]]
 Random Forest algorithm is a collection of decision trees in which each tree is trying to estimate a classification based on available attributes as instances and this is known as a vote. To reach an outcome, each vote from every tree is taken into consideration and the outcome is the most voted classification. In this way, it helps to determine the most important features of a data set.
