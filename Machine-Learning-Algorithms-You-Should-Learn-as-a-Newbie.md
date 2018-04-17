@@ -1,3 +1,4 @@
+[[https://github.com/stugit/ML/blob/master/img/Machine-Learning-Algorithms.jpg|alt=machine-learning_algorithms]]
 In our present world, the definition of manual is changing since a lot of tasks are being automated. Machine Learning algorithms are helping computers play chess, perform surgeries, process data in a meaningful way, learn how to drive cars, thus, helping them to get smarter.
 
 There is no doubt that machine learning along with artificial intelligence is gaining more popularity and becoming more accessible in past couple of years. These machine learning algorithms are mainly categorized into three different broad categories: Supervised, Unsupervised, and Reinforcement. Let us take a look at what they exactly mean.
