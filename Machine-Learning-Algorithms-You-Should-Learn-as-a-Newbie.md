@@ -38,6 +38,14 @@ Random Forest algorithm is a collection of decision trees in which each tree is 
 
 A real-world example of using this algorithm is in pharmaceutical and medical. It can be used to identify the correct combination of components in medicine and to identify disease based on a patient’s medical records by analysis.
 
+## Random Forest
+
+[[https://github.com/stugit/ML/blob/master/img/Random-Forest.jpg|alt=random-forest]]
+
+Random Forest algorithm is a collection of decision trees in which each tree is trying to estimate a classification based on available attributes as instances and this is known as a vote. To reach an outcome, each vote from every tree is taken into consideration and the outcome is the most voted classification. In this way, it helps to determine the most important features of a data set.
+
+A real-world example of using this algorithm is in pharmaceutical and medical. It can be used to identify the correct combination of components in medicine and to identify disease based on a patient’s medical records by analysis.
+
 ## K-Means
 [[https://github.com/stugit/ML/blob/master/img/k-means-algo.png|alt=k-mean-algo]]
 
