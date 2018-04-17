@@ -22,8 +22,6 @@ It uses a tree-like graph or model of decisions and their possible outcomes. To 
 
 For example, consider a population of people that use the decision tree algorithm to identify who will like to have a credit card. The age and employment status are the properties used. If a person’s age is over 25 and the person is employed, they will tend to have a credit card.
 
-[[https://github.com/stugit/ML/blob/master/img/Random-Forest.jpg|alt=random-forest]]
-
 ## Logistic Regression
 
 [[https://github.com/stugit/ML/blob/master/img/logistic-regression.png|alt=logistic-regression]]
