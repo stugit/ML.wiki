@@ -108,7 +108,7 @@ A **classification** model predicts discrete values. For example, classification
 ## First Steps with TF
  * [Video Lecture](https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/video-lecture)
  * [Toolkit](https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/toolkit)
- * [Programming Exercises]
+ * [Programming Exercises](https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/programming-exercises)
 
 ## Generalization
  * [Video Lecture]
