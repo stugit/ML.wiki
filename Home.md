@@ -115,6 +115,6 @@ A **classification** model predicts discrete values. For example, classification
  * [Peril of Overfitting](https://developers.google.com/machine-learning/crash-course/generalization/peril-of-overfitting)
 
 ## Training and Test Sets
- * Video Lecture
+ * Video Lecture (https://developers.google.com/machine-learning/crash-course/training-and-test-sets/video-lecture)
  * Splitting Data
  * Papp
