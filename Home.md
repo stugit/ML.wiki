@@ -118,3 +118,10 @@ A **classification** model predicts discrete values. For example, classification
  * [Video Lecture](https://developers.google.com/machine-learning/crash-course/training-and-test-sets/video-lecture)
  * [Splitting Data](https://developers.google.com/machine-learning/crash-course/training-and-test-sets/splitting-data)
  * [Playground Exercise](https://developers.google.com/machine-learning/crash-course/training-and-test-sets/playground-exercise)
+
+## Validation
+ * [Check Your Intuition](https://developers.google.com/machine-learning/crash-course/validation/check-your-intuition)
+ * [Video Lecture](https://developers.google.com/machine-learning/crash-course/validation/video-lecture)
+ * [Another Partition](https://developers.google.com/machine-learning/crash-course/validation/another-partition)
+ * [Programming Exercise](https://developers.google.com/machine-learning/crash-course/validation/programming-exercise)
+
